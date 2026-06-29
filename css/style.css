@@ -1,0 +1,64 @@
+h1{
+    font-weight: bold;
+    color: rgb(99, 2, 34);
+}
+
+body{
+    background-color: rgb(99, 2, 34);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.holder{
+    background-color: rgb(0, 0, 0);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(37, 37, 37, 0.5);
+    text-align: center;
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    color:  rgb(99, 2, 34);
+}
+input{
+    color:  rgb(99, 2, 34);
+    font-weight: 600;
+}
+.inputbox{
+ margin-bottom: 10px;
+}
+input[type=text]{
+    width: calc(100%-22px);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    margin: 1px;
+    background-color:  rgb(99, 2, 34);
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+    font-size: 12px;
+}
+.btn{
+    display: flex;
+    justify-content: space-evenly;
+}
+button:hover{
+    background-color:  rgb(99, 2, 34);
+    color:  rgb(255, 19, 97);
+    transition: 0.2s;
+}
+#result{
+    color:  rgb(99, 2, 34);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
